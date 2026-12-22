@@ -10,7 +10,17 @@
   <img src="https://komarev.com/ghpvc/?username=Saumy05&style=flat-square&color=blue" alt="Profile views"/>
 </div>
 
----
+<div align="center">
+  <img src="assets/status.svg" width="330" height="34" alt="Building MERN apps at Appzeto, Indore"/>
+</div>
+
+<div align="center">
+  <img src="assets/skills-marquee.svg" width="100%" alt="Skills: JavaScript, React, Node.js, Express, MongoDB, Redux, Tailwind, Java, Python, C++, Redis, Firebase, Docker, Git, Flask, REST APIs"/>
+</div>
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+</div>
 
 ## 🎯 Overview
 
@@ -24,7 +34,9 @@ I focus on **maintainable, reliable and scalable software** that fits business r
 - 🔬 Former Research Intern — NARL (DOS, GOI) (Sept 2025 – Jan 2026)  
 - 🏆 IBM National Hackathon Finalist (Top 1%)  
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+</div>
 
 ## 🛠️ Technical Focus
 
@@ -74,7 +86,9 @@ I focus on **maintainable, reliable and scalable software** that fits business r
 
 **Core concepts:** DSA · OOP · Multithreading · Asynchronous Processing · JWT-Based Authentication
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+</div>
 
 ## 💼 Experience
 
@@ -96,7 +110,9 @@ I focus on **maintainable, reliable and scalable software** that fits business r
 - Developed RESTful APIs, data-processing pipelines and interactive visualizations using Python, JavaScript, NumPy, Pandas and Plotly  
 - Optimized high-volume workflows with vectorized computation, caching and async/background processing; implemented authentication, session management, rate limiting and RBAC  
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+</div>
 
 ## 🚀 Selected Projects
 
@@ -121,9 +137,16 @@ I focus on **maintainable, reliable and scalable software** that fits business r
 - Multithreaded C++ system supporting concurrent bookings and dynamic surge pricing  
 - Led a 4-member team through the 24-hour hackathon to a **Top 1% national finalist** result  
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+</div>
 
 ## 🏆 Highlights
+
+<div align="center">
+  <img src="assets/highlights.svg" width="100%" alt="200K+ lightning events a day, 100+ students mentored, IBM Hackathon Top 1%, CGPA 7.9"/>
+</div>
+
 - 🥇 IBM National Hackathon Finalist (Top 1%)  
 - 🔬 Research Intern at NARL (DOS, GOI): lightning data platform at 200K+ events/day  
 - 👨‍🏫 Mentored 100+ students in DSA and algorithmic problem solving  
@@ -131,11 +154,13 @@ I focus on **maintainable, reliable and scalable software** that fits business r
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saumy05/Saumy05/output/github-contribution-grid-snake-dark.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Saumy05/Saumy05/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/Saumy05/Saumy05/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+</div>
 
 ## 🔗 Connect
 <div align="center">
@@ -153,7 +178,9 @@ I focus on **maintainable, reliable and scalable software** that fits business r
   </a>
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Building%20Scalable%20Web%20Apps&fontSize=22&animation=fadeIn"/>

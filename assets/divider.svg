@@ -1,0 +1,8 @@
+<svg viewBox="0 0 880 6" width="880" height="6" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+<defs><linearGradient id="g" x1="0" x2="880" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#4CAF50"/><stop offset=".33" stop-color="#2196F3"/>
+<stop offset=".66" stop-color="#9C27B0"/><stop offset="1" stop-color="#4CAF50"/></linearGradient>
+<linearGradient id="g2" x1="880" x2="1760" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4CAF50"/><stop offset=".33" stop-color="#2196F3"/><stop offset=".66" stop-color="#9C27B0"/><stop offset="1" stop-color="#4CAF50"/></linearGradient><mask id="m"><rect width="880" height="6" rx="3" fill="#fff"/></mask></defs>
+<style>.f{animation:s 6s linear infinite}@keyframes s{to{transform:translateX(-880px)}}</style>
+<g mask="url(#m)"><g class="f"><rect width="880" height="6" fill="url(#g)"/>
+<rect x="880" width="880" height="6" fill="url(#g2)" /></g></g></svg>
