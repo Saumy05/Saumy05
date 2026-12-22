@@ -128,6 +128,13 @@ I focus on **maintainable, reliable and scalable software** that fits business r
 - 🔬 Research Intern at NARL (DOS, GOI): lightning data platform at 200K+ events/day  
 - 👨‍🏫 Mentored 100+ students in DSA and algorithmic problem solving  
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saumy05/Saumy05/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Saumy05/Saumy05/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
 ---
 
 ## 🔗 Connect
